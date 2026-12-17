@@ -1,2 +1,4 @@
-# CollageBoard
-This will be a first project along with a collage of things that I like. I hope to act interactivity in the future.
+# Welcome
+
+## Introduction
+CollageBoard is a project where I post pictures of things I like and enjoy. I hope to use this website as a personal collage for my friends and family to look at.
